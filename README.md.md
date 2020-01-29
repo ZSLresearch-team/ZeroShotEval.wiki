@@ -10,12 +10,17 @@
  
 ## Рекомендуемые навыки
 1. Английский язык для чтения технической литературы
-2. Знание основ языка python
-3. Понимать работу нейронных сетей
+2. Понимать работу нейронных сетей
  * CNN
  * RNN
  * VAE
  * GAN
+4. Знать математические дисциплин
+ *
+ *
+ *
+ *
+5. Знание основ языка python
 
 ## Материалы и курсы по машинному обучению, и python
 1.[Базовый курс по  ML](https://www.coursera.org/learn/machine-learning)
@@ -26,13 +31,15 @@
 
 4.[Keras доступен на официальном сайте](https://keras.io/getting-started/sequential-model-guide/)
 
-5.[Книги](https://drive.google.com/drive/folders/1ngisRbvktPKkRaX4pzQs9a6o_WIUubDi?usp=sharing)
+5.[PyTorch – обучение монастыря с нуля](https://coderlessons.com/tutorials/python-technologies/uznaite-pytorch/pytorch-kratkoe-rukovodstvo)
+
+6.[Книги](https://drive.google.com/drive/folders/1ngisRbvktPKkRaX4pzQs9a6o_WIUubDi?usp=sharing)
 
 	1. Python и машинное обучение (ru),
 	2. Библиотека Keras - инструмент глубокого обучения,
 	3. Простой Python (ru)) 
 
-6.Канал в телеграмме с подборками книг: https://t.me/python_textbooks
+7.Канал в телеграмме с подборками книг: https://t.me/python_textbooks
 
 ## Ознакомительные статьи
 Проект держится на этих статьях.
