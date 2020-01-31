@@ -45,8 +45,8 @@
 
 ## Ознакомительные статьи
 Проект держится на этих статьях.
-- http://nekvi.bet.r.us.a2ip.ru/pdf/1712.00981v2.pdf
-- http://bcranpprff.gurpis.pbz.r.us.a2ip.ru/content_CVPR_2019/papers/Schonfeld_Generalized_Zero-_and_Few-Shot_Learning_via_Aligned_Variational_Autoencoders_CVPR_2019_paper.pdf
+- https://arxiv.org/abs/1712.00981
+- https://arxiv.org/abs/1812.01784
 
 ## Используемые репозитории
 Здесь реализация разных нейронных сетей на базе статей.
