@@ -8,6 +8,7 @@
 Стоит задача: обучить нейронную сеть видеть даже те классы, у которых очень маленькая выборка изображений.
 
 ## Установка окружения
+[Указана здесь]: https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c
 0. На устройстве операционная система
  - Windows 7, 10
  - linux
@@ -33,13 +34,6 @@
 
     - ...
 
-## Сокращения и термины в документах
- * ML  - machine learning	
- * CNN - сверточная нейронная сеть
- * RNN - рекуррентная нейронная сеть
- * VAE - вариационный автоэнкодер
- * GAN - генеративно-состязательная нейронная сеть
- 
 ## Рекомендуемые навыки
 1. Английский язык для чтения технической литературы
 2. Понимать работу нейронных сетей
@@ -50,12 +44,6 @@
 3. Знание основ языка python
 
 ## Материалы и курсы по машинному обучению, и python
-1.[Базовый курс по  ML](https://www.coursera.org/learn/machine-learning)
-
-2.[Метрики точности в ML](https://habr.com/ru/company/ods/blog/328372/)
-
-3.[Углубленное знакомство с машинным обучением за 15 часов экспертных видеороликов](http://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
-
 4.[Keras доступен на официальном сайте](https://keras.io/getting-started/sequential-model-guide/)
 
 5.[PyTorch – обучение монастыря с нуля](https://coderlessons.com/tutorials/python-technologies/uznaite-pytorch/pytorch-kratkoe-rukovodstvo)
@@ -65,8 +53,6 @@
 	1. Python и машинное обучение (ru),
 	2. Библиотека Keras - инструмент глубокого обучения,
 	3. Простой Python (ru)) 
-
-7.Канал в телеграмме с подборками книг: https://t.me/python_textbooks
 
 8.[Полезная статья, если интересно углубиться в ML](https://habr.com/ru/post/432670/)
 
