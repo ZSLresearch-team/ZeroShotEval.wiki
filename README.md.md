@@ -44,17 +44,6 @@
  * GAN
 3. Знание основ языка python
 
-## Материалы и курсы по машинному обучению, и python
-4.[Keras доступен на официальном сайте](https://keras.io/getting-started/sequential-model-guide/)
-
-5.[PyTorch – обучение монастыря с нуля](https://coderlessons.com/tutorials/python-technologies/uznaite-pytorch/pytorch-kratkoe-rukovodstvo)
-
-6.[Книги](https://drive.google.com/drive/folders/1ngisRbvktPKkRaX4pzQs9a6o_WIUubDi?usp=sharing)
-
-	1. Python и машинное обучение (ru),
-	2. Библиотека Keras - инструмент глубокого обучения,
-	3. Простой Python (ru)) 
-
 8.[Полезная статья, если интересно углубиться в ML](https://habr.com/ru/post/432670/)
 
 ## Ознакомительные статьи
