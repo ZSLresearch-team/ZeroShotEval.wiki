@@ -68,4 +68,5 @@ chmod 755 install_to_venv.sh
 
 Проект состоит из комбинаций репозиториев.
 
+1.[Основы работы с git](https://git-scm.com/book/ru/v2/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Git)
 8.[Полезная статья, если интересно углубиться в ML](https://habr.com/ru/post/432670/)
