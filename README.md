@@ -46,7 +46,13 @@
 
     - ...
 
-   6. [Скачиваем репозиторий](https://github.com/ZSLresearch-team/ZeroShotEval)
+2. Через git [cкачиваем репозиторий](https://github.com/ZSLresearch-team/ZeroShotEval)
+3. Устанавливаем виртуальное окружение install_to_venv.sh
+  * Открываем git и пишем туда:
+```bash
+chmod 755 install_to_venv.sh
+./install_to_venv.sh
+```
 
 ## Ознакомительные статьи
 Проект базируется на этих статьях.
