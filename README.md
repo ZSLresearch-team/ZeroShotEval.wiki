@@ -18,13 +18,13 @@
 4. Уметь работать с git
 
 ## Установка окружения
-[Указана здесь]: https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c
+[Указана здесь](https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c)
 
 0. Рабочие операционные системы
  - Windows 7, 10
  - linux
  - Mac OS X
- - другие платформы которые надо проверять есть ли на сайте [Переходим на сайт python](https://www.python.org/)
+ - другие платформы проверяем есть ли на сайте [Переходим на сайт python](https://www.python.org/)
  - На Windows XP или более ранних версиях не работает!
 1. Устанавливаем python
    1. [Переходим на сайт python](https://www.python.org/)
