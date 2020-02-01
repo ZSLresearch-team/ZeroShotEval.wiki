@@ -58,7 +58,7 @@
 2. Устанавливаем [git](https://git-scm.com/downloads) под установленную ОС
 3. Через git [cкачиваем репозиторий](https://github.com/ZSLresearch-team/ZeroShotEval)
 4. Устанавливаем виртуальное окружение install_to_venv.sh
-  * Открываем git и пишем туда:
+  * Открываем командную строку или терминал (в зависимости от системы) и пишем туда:
 ```bash
 chmod 755 install_to_venv.sh
 ./install_to_venv.sh
