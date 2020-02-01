@@ -70,14 +70,12 @@ chmod 755 install_to_venv.sh
 - https://arxiv.org/abs/1812.01784
 
 ## Используемые репозитории
-Здесь реализация нейронных сетей на базе статей. 
+Проект состоит из комбинаций репозиториев:
 - https://github.com/edgarschnfld/CADA-VAE-PyTorch
 - https://github.com/chichilicious/Generalized-Zero-Shot-Learning-via-Aligned-Variational-Autoencoders
 - https://github.com/Abhipanda4/Feature-Generating-Networks
 - https://github.com/akku1506/Feature-Generating-Networks-for-ZSL
 
-Проект состоит из комбинаций репозиториев.
-
 1.[Основы работы с git](https://git-scm.com/book/ru/v2/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Git)
 
-8.[Полезная статья, если интересно углубиться в ML](https://habr.com/ru/post/432670/)
+8.[Полезная статья, если интересно углубиться в ML и математику внутри нее.](https://habr.com/ru/post/432670/)
