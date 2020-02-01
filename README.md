@@ -20,8 +20,6 @@
 ## Установка окружения
 [Указана здесь]: https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c
 
-0. Устанавливаем [git](https://git-scm.com/downloads) под установленную ОС
-
 0. Рабочие операционные системы
  - Windows 7, 10
  - linux
@@ -47,9 +45,9 @@
     General options:
 
     - ...
-
-2. Через git [cкачиваем репозиторий](https://github.com/ZSLresearch-team/ZeroShotEval)
-3. Устанавливаем виртуальное окружение install_to_venv.sh
+2. Устанавливаем [git](https://git-scm.com/downloads) под установленную ОС
+3. Через git [cкачиваем репозиторий](https://github.com/ZSLresearch-team/ZeroShotEval)
+4. Устанавливаем виртуальное окружение install_to_venv.sh
   * Открываем git и пишем туда:
 ```bash
 chmod 755 install_to_venv.sh
