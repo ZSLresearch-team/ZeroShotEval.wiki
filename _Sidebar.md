@@ -1,7 +1,7 @@
 # Zero-Shot Eval
  * **[[Home]]**
  * **[[Pipeline]]**
- * **[[Dataloader]]**
+   * [[Dataloader]]
    * [[Modality feature generator]]
    * [[Zero-Shot Neural Network]]
    * [[Evaluation procedure]]
