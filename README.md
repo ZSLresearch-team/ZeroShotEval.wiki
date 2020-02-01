@@ -19,7 +19,7 @@
 
 ## Установка окружения
 [Указана здесь]: https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c
-0. Устанавливаем git
+0. Устанавливаем [git](https://git-scm.com/downloads) под установленную ОС
 0. Рабочие операционные системы
  - Windows 7, 10
  - linux
