@@ -1,5 +1,6 @@
 # Zero-Shot Eval
  * **[[Home]]**
+   * [[рекомендуемые навыки]]
  * **[[Pipeline]]**
    * [[Dataloader]]
    * [[Modality feature generator]]
