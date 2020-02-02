@@ -11,13 +11,6 @@
 
 Особенность в том, что обучаем её, базируясь на описании известных классов. С помощью классов, извлеченных из описаний, классифицируем индивидуальности классов изображений.
 
-
-## zero-shot с расстояния пары шагов
-
-[Rethinking Zero-Shot Learning: A Conditional Visual Classification Perspective](https://arxiv.org/abs/1909.05995)
-
-[Applications of Zero-Shot Learning](https://towardsdatascience.com/applications-of-zero-shot-learning-f65bb232963f)
-
 1.[Основы работы с git](https://git-scm.com/book/ru/v2/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Git)
 
 8.[Полезная статья, если интересно углубиться в ML и математику внутри нее.](https://habr.com/ru/post/432670/)
