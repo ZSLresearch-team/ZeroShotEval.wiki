@@ -18,9 +18,6 @@
 
 [Applications of Zero-Shot Learning](https://towardsdatascience.com/applications-of-zero-shot-learning-f65bb232963f)
 
-## Инструкция по применению
-- Чтобы выполнить тестовый запуск, выполните сценарий оболочки `run_example.sh`. Он запустит скрипт на тестовых данных, представленных в папке `example /`.
-
 ## Ознакомительные статьи
 Проект базируется на этих статьях.
 - https://arxiv.org/abs/1712.00981
