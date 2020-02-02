@@ -1,0 +1,5 @@
+## zero-shot с расстояния пары шагов
+
+[Rethinking Zero-Shot Learning: A Conditional Visual Classification Perspective](https://arxiv.org/abs/1909.05995)
+
+[Applications of Zero-Shot Learning](https://towardsdatascience.com/applications-of-zero-shot-learning-f65bb232963f)
