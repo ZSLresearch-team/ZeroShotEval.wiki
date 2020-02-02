@@ -18,10 +18,6 @@
 
 [Applications of Zero-Shot Learning](https://towardsdatascience.com/applications-of-zero-shot-learning-f65bb232963f)
 
-## Ознакомительные статьи
-Проект базируется на этих статьях.
-- https://arxiv.org/abs/1712.00981
-- https://arxiv.org/abs/1812.01784
 ## Используемые репозитории
 Проект состоит из комбинаций репозиториев:
 - https://github.com/edgarschnfld/CADA-VAE-PyTorch
