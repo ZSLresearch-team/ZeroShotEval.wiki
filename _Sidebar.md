@@ -1,6 +1,6 @@
 # Zero-Shot Eval
  * [[Home]]
- * [[zero shot learning]]
+ * [[zero shot learning с расстояния пары шагов]]
  * [[рекомендуемые навыки]]
  * [[technical task]]
  * [[pipeline]]
