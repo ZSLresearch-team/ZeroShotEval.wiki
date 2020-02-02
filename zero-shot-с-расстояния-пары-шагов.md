@@ -1,4 +1,4 @@
-## zero-shot с расстояния пары шагов
+## zero-shot learning с расстояния пары шагов
 
 [Rethinking Zero-Shot Learning: A Conditional Visual Classification Perspective](https://arxiv.org/abs/1909.05995)
 
