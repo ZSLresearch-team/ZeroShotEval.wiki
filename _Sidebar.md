@@ -1,9 +1,12 @@
 # Zero-Shot Eval
  * [[Home]]
+ * [[zero shot learning]]
  * [[рекомендуемые навыки]]
- * **[[Pipeline]]**
-   * [[Dataloader]]
-   * [[Modality feature generator]]
-   * [[Zero-Shot Neural Network]]
-   * [[Evaluation procedure]]
- * **[[Key papers]]**
+ * [[technical task]]
+ * [[pipeline]]
+ * [[key papers]]
+ * [[Используемые репозитории]]
+ * [[Инструкция по применению]]
+ * [[Подтягиваем базовые знания]]
+ * [[Zero-Shot Neural Network]]
+ * [[Evaluation procedure]]
