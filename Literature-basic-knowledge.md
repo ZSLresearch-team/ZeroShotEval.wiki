@@ -30,5 +30,5 @@
 
 11. [Специализация: Машинное обучение и анализ данных](https://www.coursera.org/specializations/machine-learning-data-analysis?action=enroll&utm_campaign=yalanding&utm_medium=institutions&utm_source=yandex);
 
-12. [Полезная статья, если интересно углубиться в МО и математику внутри нее.](https://habr.com/ru/post/432670/).
+12. [Полезная статья, если интересно углубиться в МО и математику внутри нее](https://habr.com/ru/post/432670/).
 
