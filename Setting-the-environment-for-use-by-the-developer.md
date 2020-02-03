@@ -5,7 +5,7 @@
  - Microsoft Windows 7, 10
  - Linux
  - Mac OS X
- - Other platforms check if there is a site [Go to the site python](https://www.python.org/).
+ - We check other platforms on the [python website](https://www.python.org/).
  - On Windows XP or earlier does not work!
 1. Install python
    1. [Go to the site python](https://www.python.org/).
