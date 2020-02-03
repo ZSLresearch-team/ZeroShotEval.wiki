@@ -1,4 +1,4 @@
-## Setting the environment to use
+## Setting the environment for use by the developer
 [Installation here](https://www.draw.io/#G15vlbcPuDeftojYPo18hu9mE0RcfmdK9c)
 
 0. Working operating systems
