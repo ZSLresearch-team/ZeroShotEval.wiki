@@ -7,6 +7,6 @@
  * [[Key papers]]
  * [[Used repositories]]
  * [[Instructions for use]]
- * [[Подтягиваем базовые знания]]
+ * [[Literature basic knowledge]]
  * [[Zero-Shot Neural Network]]
  * [[Evaluation procedure]]
