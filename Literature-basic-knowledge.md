@@ -2,17 +2,17 @@
 
 0. Отечественные курсы членов Open Data Science Community по [машинному обучению](https://mlcourse.ai/), а также по [глубокому обучению](https://dlcourse.ai/);
 
-1. [Базовый курс по  ML от Стэнфордского университета:](https://www.coursera.org/learn/machine-learning);
+1. [Базовый курс по  ML от Стэнфордского университета](https://www.coursera.org/learn/machine-learning);
 
-2. [Метрики точности в ML:](https://habr.com/ru/company/ods/blog/328372/);
+2. [Метрики точности в ML](https://habr.com/ru/company/ods/blog/328372/);
 
-3. [Углубленное знакомство с машинным обучением за 15 часов экспертных видеороликов:](http://www.dataschool.io/15-hours-of-expert-machine-learning-videos/);
+3. [Углубленное знакомство с машинным обучением за 15 часов экспертных видеороликов](http://www.dataschool.io/15-hours-of-expert-machine-learning-videos/);
 
 4. [Книги:](https://drive.google.com/drive/folders/1ngisRbvktPKkRaX4pzQs9a6o_WIUubDi?usp=sharing)
 
 	1. Python и машинное обучение (ru),
 	2. Библиотека Keras - инструмент глубокого обучения,
-	3. Простой Python (ru)) 
+	3. Простой Python (ru));
 
 5. Каналы в Telegram: [книги по Python](https://t.me/python_textbooks), [самые актуальные статьи и некоторые материалы по ИИ и МО](https://t.me/ArtificalIntelligenceArticles), [русскоязычный чат по Data Science](https://t.me/datasciencechat);
 
