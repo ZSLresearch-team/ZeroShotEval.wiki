@@ -1,7 +1,7 @@
 # Zero-Shot Eval
  * [[Home]]
  * [[Zero-shot learning с расстояния пары шагов]]
- * [[Рекомендуемые навыки]]
+ * [[Recommended skills]]
  * [[technical task]]
  * [[pipeline]]
  * [[key papers]]
