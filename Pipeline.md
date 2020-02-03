@@ -1,6 +1,6 @@
 Пайплайн состоит из четырех основных блоков, отображенных на схеме:
 
-* Dataloaders
+* Dataloader (+ Iterator) 
 * Modality feature generators
 * Zero-Shot Neural Networks
 * Evaluation procedures
