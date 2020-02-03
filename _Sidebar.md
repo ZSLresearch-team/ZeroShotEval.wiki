@@ -4,7 +4,7 @@
  * [[Recommended skills]]
  * [[Technical task]]
  * [[pipeline]]
- * [[key papers]]
+ * [[Key papers]]
  * [[Используемые репозитории]]
  * [[Инструкция по применению]]
  * [[Подтягиваем базовые знания]]
