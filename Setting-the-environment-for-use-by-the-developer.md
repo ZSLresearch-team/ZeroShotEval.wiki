@@ -33,3 +33,9 @@
 chmod 755 install_to_venv.sh
 ./install_to_venv.sh
 ```
+
+### Important!
+
+#### For VAE networks we use the PyTorch framework.
+
+#### For GAN networks we use the TensorFlow framework.
