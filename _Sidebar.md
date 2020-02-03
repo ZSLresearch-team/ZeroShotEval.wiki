@@ -2,7 +2,7 @@
  * [[Home]]
  * [[Zero-shot learning с расстояния пары шагов]]
  * [[Recommended skills]]
- * [[technical task]]
+ * [[Technical task]]
  * [[pipeline]]
  * [[key papers]]
  * [[Используемые репозитории]]
