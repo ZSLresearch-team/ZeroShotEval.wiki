@@ -8,5 +8,4 @@
  * [[Used repositories]]
  * [[Instructions for use]]
  * [[Literature basic knowledge]]
- * [[Zero-Shot Neural Network]]
  * [[Evaluation procedure]]
