@@ -6,6 +6,7 @@
  * [[pipeline]]
  * [[Key papers]]
  * [[Used repositories]]
+ * [[Setting the environment for use by the developer]]
  * [[Instructions for use]]
  * [[Literature basic knowledge]]
  * [[Evaluation procedure]]
